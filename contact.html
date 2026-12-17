@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connect with Disha through email, GitHub and LinkedIn.">
+    <title>Contact | Disha</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">disha<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    type="button" aria-label="Open navigation"
+                    aria-expanded="false" aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <a href="resume.html" class="nav-button">View Resume ↗</a>
+
+        </nav>
+    </header>
+
+    <main class="contact-page">
+
+        <!-- Contact Hero -->
+        <section class="contact-hero">
+
+            <div class="contact-hero-content">
+
+                <p class="contact-eyebrow">
+                    ✦ HAVE AN IDEA? LET'S CONNECT
+                </p>
+
+                <h1>
+                    Let's make<br>
+                    something <span>happen.</span>
+                </h1>
+
+                <p>
+                    Interested in technology, collaboration or
+                    exchanging ideas? I'd be happy to connect.
+                    Drop me a message or find me on my professional
+                    platforms.
+                </p>
+
+                <div class="contact-availability">
+                    <span class="availability-dot"></span>
+                    Open to meaningful connections
+                </div>
+
+            </div>
+
+            <div class="contact-decoration">
+                <div class="contact-decoration-circle">
+                    <span>✉</span>
+                </div>
+
+                <div class="contact-floating-note note-one">
+                    Say hello!
+                </div>
+
+                <div class="contact-floating-note note-two">
+                    Let's collaborate ↗
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Contact Information and Form -->
+        <section class="contact-main">
+
+            <!-- Contact Information -->
+            <div class="contact-information">
+
+                <p class="contact-section-label">GET IN TOUCH</p>
+
+                <h2>Find me here.</h2>
+
+                <p class="contact-description">
+                    These are the best ways to reach me and explore
+                    my professional work.
+                </p>
+
+                <!-- Email -->
+                <a href="mailto:disha.oct05@gmail.com"
+                   class="contact-method">
+
+                    <span class="contact-method-icon">✉</span>
+
+                    <span class="contact-method-details">
+                        <small>EMAIL ME</small>
+                        <strong>disha.oct05@gmail.com</strong>
+                        <span>Send me an email ↗</span>
+                    </span>
+
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/dishaupoojary"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-method">
+
+                    <span class="contact-method-icon">⌘</span>
+
+                    <span class="contact-method-details">
+                        <small>GITHUB</small>
+                        <strong>dishaupoojary</strong>
+                        <span>Explore my repositories ↗</span>
+                    </span>
+
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://linkedin.com/in/disha-u-b4662432a"
+                   target="_blank" rel="noopener noreferrer"
+                   class="contact-method">
+
+                    <span class="contact-method-icon">in</span>
+
+                    <span class="contact-method-details">
+                        <small>LINKEDIN</small>
+                        <strong>Disha U</strong>
+                        <span>Connect professionally ↗</span>
+                    </span>
+
+                </a>
+
+                <div class="contact-small-note">
+                    <span>✦</span>
+                    Always happy to learn, collaborate and exchange ideas.
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-card">
+
+                <div class="contact-form-heading">
+                    <p class="contact-section-label">SEND A MESSAGE</p>
+                    <h2>Drop me a note.</h2>
+                    <p>Fill in the details below to get in touch.</p>
+                </div>
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+
+                        <label for="visitorName">Your Name</label>
+
+                        <input
+                            type="text"
+                            id="visitorName"
+                            name="visitorName"
+                            placeholder="Enter your name"
+                            required
+                            maxlength="80"
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="visitorEmail">Your Email</label>
+
+                        <input
+                            type="email"
+                            id="visitorEmail"
+                            name="visitorEmail"
+                            placeholder="Enter your email address"
+                            required
+                            maxlength="150"
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="visitorSubject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="visitorSubject"
+                            name="visitorSubject"
+                            placeholder="What would you like to discuss?"
+                            required
+                            maxlength="120"
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="visitorMessage">Message</label>
+
+                        <textarea
+                            id="visitorMessage"
+                            name="visitorMessage"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                            maxlength="2000"
+                        ></textarea>
+
+                    </div>
+
+                    <button type="submit" class="contact-submit-button">
+                        Prepare Email ↗
+                    </button>
+
+                    <p id="formStatus" class="form-status"
+                       role="status" aria-live="polite"></p>
+
+                    <p class="form-note">
+                        This form opens your email application.
+                        Your message is not stored on this website.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Designed with curiosity & a little bit of code.</p>
+        <p>© 2026 Disha. All rights reserved.</p>
+    </footer>
+
+    <!-- jQuery and JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
